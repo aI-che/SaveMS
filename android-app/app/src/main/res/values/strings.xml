@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SaveMS Shield</string>
+    <string name="notification_listener_label">SaveMS Mesaj Güvenlik Dinleyicisi</string>
+    <string name="protection_channel_name">SaveMS Koruma Servisi</string>
+    <string name="protection_channel_desc">Gerçek zamanlı cihaz içi phishing ve smishing koruması durumu</string>
+</resources>
