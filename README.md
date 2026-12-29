@@ -4,6 +4,19 @@ SaveMS helps users inspect suspicious messages in Turkish and English. It combin
 
 **Project status** · Research prototype with a Turkish interface. The public source includes the rules, training code and tests. It ships without message datasets, third-party feeds or trained weights.
 
+## Screenshots
+
+The simulator flags a synthetic SMS that threatens account suspension and asks for a verification code. The inspector highlights the matching phrase and shows the lexical fallback scores. Live lookups were disabled for this scan.
+
+![SaveMS simulator showing a 77 out of 100 risk score and the signals behind the warning](docs/screenshots/save.png)
+
+<details>
+<summary>View scan history and risk thresholds</summary>
+
+![Local demo scans with controls for warning thresholds and contact trust](docs/screenshots/history.png)
+
+</details>
+
 ## Try a local scan
 
 Use Python 3.12 and Node.js 24. Run these commands from the repository root on Linux.
